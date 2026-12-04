@@ -16,6 +16,8 @@ validation:
   boolean: 'Поље :attribute мора бити тачно или нетачно.'
   distinct: 'Поље :attribute има дуплирану вредност.'
   exists: 'Изабрана вредност поља :attribute је неважећа.'
+  file_too_large: 'Фајл :attribute је превелик.'
+  file_upload_failed: 'Фајл :attribute није успео да се отпреми.'
   filled: 'Поље :attribute мора имати неку вредност.'
   in: 'Изабрана вредност поља :attribute је неважећа.'
   not_in: 'Изабрана вредност поља :attribute је неважећа.'
